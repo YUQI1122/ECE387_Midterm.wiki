@@ -1,0 +1,1 @@
+Before build the smoke detector, I need to know how sensitive the gas sensor is when applying different kinds of gases. I choose butane, alcohol, smoke from vapor and smoke from cigarettes to see the gas sensor is how sensitive to these gases. Firstly, I write the code to show the analog value of nature gas. Then, I detect the analog value for these four gases one by one. 
